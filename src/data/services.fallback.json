@@ -1,0 +1,225 @@
+{
+  "source": "fallback",
+  "updatedAt": "2026-07-19T00:00:00.000Z",
+  "categories": [
+    {
+      "id": "ongles-mains",
+      "name": "Ongles mains",
+      "services": [
+        {
+          "id": "semi-permanent-mains",
+          "name": "Semi-permanent",
+          "duration": "1h",
+          "price": "20 €",
+          "description": "Sans nail art, décoration, French ou baby-boomer (à ajouter en option « nailart »)."
+        },
+        {
+          "id": "gainage-mains",
+          "name": "Gainage (renforcement)",
+          "duration": "1h 30min",
+          "price": "25 €",
+          "description": "Base de gel sur ongles naturels pour consolider et galber. Tenue 3 à 4 semaines."
+        },
+        {
+          "id": "pose-americaine",
+          "name": "Pose américaine (rallongement)",
+          "duration": "1h",
+          "price": "30 €",
+          "description": "Rallongement complet avec capsules de gel. Tenue 3 à 4 semaines."
+        },
+        {
+          "id": "remplissage-mains",
+          "name": "Remplissage",
+          "duration": "1h 30min",
+          "price": "25 €",
+          "description": "Sans nail art — option nailart à réserver à la suite si besoin."
+        },
+        {
+          "id": "depose-mains",
+          "name": "Dépose seule",
+          "duration": "45min",
+          "price": "à partir de 10 €"
+        }
+      ]
+    },
+    {
+      "id": "ongles-pieds",
+      "name": "Ongles pieds",
+      "services": [
+        {
+          "id": "semi-permanent-pieds",
+          "name": "Semi-permanent",
+          "duration": "1h",
+          "price": "20 €"
+        },
+        {
+          "id": "gainage-pieds",
+          "name": "Gainage",
+          "duration": "1h",
+          "price": "25 €"
+        },
+        {
+          "id": "depose-pieds",
+          "name": "Dépose seule",
+          "duration": "30min",
+          "price": "10 €"
+        },
+        {
+          "id": "depose-autre-po",
+          "name": "Dépose (pose autre PO)",
+          "duration": "5min",
+          "price": "5 €"
+        },
+        {
+          "id": "reparations",
+          "name": "Réparations",
+          "duration": "15min",
+          "price": "2 €",
+          "description": "Réparation d’ongle cassé ou fissuré."
+        }
+      ]
+    },
+    {
+      "id": "rehaussement-cils",
+      "name": "Réhaussement de cils",
+      "services": [
+        {
+          "id": "rehaussement",
+          "name": "Rehaussement cils",
+          "duration": "1h",
+          "price": "25 €",
+          "description": "Courbe durable pour ouvrir le regard. Teinture non incluse — ajouter l’option teinture."
+        },
+        {
+          "id": "teinture-cils",
+          "name": "Teinture cils",
+          "duration": "30min",
+          "price": "10 €"
+        },
+        {
+          "id": "depose-rehaussement",
+          "name": "Dépose",
+          "duration": "30min",
+          "price": "15 €"
+        }
+      ]
+    },
+    {
+      "id": "cil-a-cil",
+      "name": "Cil à cil",
+      "services": [
+        {
+          "id": "cil-a-cil",
+          "name": "Cil à cil",
+          "duration": "2h",
+          "price": "35 €",
+          "description": "Une extension par cil naturel — effet mascara ultra naturel."
+        },
+        {
+          "id": "remplissage-cac-2s",
+          "name": "Remplissage cil à cil — 2 semaines",
+          "duration": "1h 30min",
+          "price": "25 €"
+        },
+        {
+          "id": "remplissage-cac-3s",
+          "name": "Remplissage cil à cil — 3 semaines",
+          "duration": "1h 30min",
+          "price": "30 €"
+        },
+        {
+          "id": "depose-cac",
+          "name": "Dépose",
+          "duration": "1h",
+          "price": "20 €"
+        }
+      ]
+    },
+    {
+      "id": "volume-mixte",
+      "name": "Volume Mixte",
+      "services": [
+        {
+          "id": "volume-mixte",
+          "name": "Volume Mixte",
+          "duration": "2h",
+          "price": "45 €",
+          "description": "Compromis naturel / volume — cil à cil + bouquets russes."
+        },
+        {
+          "id": "remplissage-mixte-2s",
+          "name": "Remplissage Mixte — 2 semaines",
+          "duration": "1h 30min",
+          "price": "35 €"
+        },
+        {
+          "id": "remplissage-mixte-3s",
+          "name": "Remplissage Mixte — 3 semaines",
+          "duration": "1h 30min",
+          "price": "40 €"
+        },
+        {
+          "id": "depose-mixte",
+          "name": "Dépose",
+          "duration": "1h",
+          "price": "20 €"
+        }
+      ]
+    },
+    {
+      "id": "volume-russe",
+      "name": "Volume Russe",
+      "services": [
+        {
+          "id": "volume-russe",
+          "name": "Volume Russe",
+          "duration": "2h",
+          "price": "50 €",
+          "description": "Bouquets ultra légers faits main — résultat intense et fourni."
+        },
+        {
+          "id": "remplissage-vr-2s",
+          "name": "Remplissage Volume Russe — 2 semaines",
+          "duration": "2h",
+          "price": "40 €"
+        },
+        {
+          "id": "remplissage-vr-3s",
+          "name": "Remplissage Volume Russe — 3 semaines",
+          "duration": "2h",
+          "price": "45 €"
+        },
+        {
+          "id": "depose-vr",
+          "name": "Dépose",
+          "duration": "1h",
+          "price": "20 €"
+        }
+      ]
+    },
+    {
+      "id": "maquillage",
+      "name": "Maquillage",
+      "services": [
+        {
+          "id": "mariee",
+          "name": "Mariée (1 essai offert)",
+          "duration": "1h 30min",
+          "price": "80 €"
+        },
+        {
+          "id": "invitee",
+          "name": "Invitée / événement",
+          "duration": "1h",
+          "price": "30 €"
+        },
+        {
+          "id": "essai-maquillage",
+          "name": "Essai maquillage",
+          "duration": "1h",
+          "price": "30 €"
+        }
+      ]
+    }
+  ]
+}
